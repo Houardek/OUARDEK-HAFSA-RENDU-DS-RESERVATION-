@@ -1,0 +1,22 @@
+2026-11-27T11:29:34.404552700	anonyme	login	ÉCHEC	Email ou mot de passe incorrect.
+2026-11-27T11:29:38.826224200	anonyme	login	ÉCHEC	Email ou mot de passe incorrect.
+2026-11-27T11:33:45.855724800	anonyme	login	ÉCHEC	Email ou mot de passe incorrect.
+2026-11-27T11:34:55.134590200	Administrateur	login	OK	Connexion réussie.
+2026-11-27T11:34:55.370873400	Administrateur	reservations	OK	OK
+2026-11-27T11:34:55.513768	Administrateur	salles	OK	OK
+2026-11-27T11:35:16.012953800	Administrateur	ajouter	ÉCHEC	Vérifiez les heures et le motif.
+2026-11-27T11:35:24.759878200	Administrateur	ajouter	OK	Opération enregistrée.
+2026-11-27T11:35:24.911886700	Administrateur	reservations	OK	OK
+2026-11-27T11:35:25.020715700	Administrateur	salles	OK	OK
+2026-11-27T11:49:17.021272200	anonyme	login	ÉCHEC	Email ou mot de passe incorrect.
+2026-11-27T11:50:14.110494900	anonyme	login	ÉCHEC	Email ou mot de passe incorrect.
+2026-11-27T11:51:28.885997100	anonyme	login	ÉCHEC	Email ou mot de passe incorrect.
+2026-11-27T11:51:54.735494800	Administrateur	login	OK	Connexion réussie.
+2026-11-27T11:53:56.883983700	Administrateur	login	OK	Connexion réussie.
+2026-11-27T11:53:57.023105400	Administrateur	reservations	OK	OK
+2026-11-27T11:53:57.102957200	Administrateur	salles	OK	OK
+2026-11-27T11:55:59.228280700	Sara	login	OK	Connexion réussie.
+2026-11-27T11:55:59.540621400	Sara	reservations	OK	OK
+2026-11-27T11:55:59.809455400	Sara	salles	OK	OK
+2026-11-27T11:56:24.694398100	Sara	ajouter	ÉCHEC	Vérifiez les heures et le motif.
+2026-11-27T11:56:40.713935500	Sara	ajouter	ÉCHEC	Vérifiez les heures et le motif.

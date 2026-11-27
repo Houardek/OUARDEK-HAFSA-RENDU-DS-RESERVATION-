@@ -1,0 +1,44 @@
+RÉSERVATION DE SALLES
+
+DÉMARRAGE
+1. Installez Java 17 ou plus récent si nécessaire.
+2. Double-cliquez sur serveur.bat et laissez la fenêtre ouverte.
+3. Double-cliquez sur client.bat. Répétez pour ouvrir plusieurs clients.
+4. Connectez-vous avec un compte de démonstration.
+
+COMPTE                     MOT DE PASSE     RÔLE
+admin@demo.ma              admin123         Administrateur
+sara@demo.ma               sara123          Utilisateur
+yassine@demo.ma            yassine123        Utilisateur
+
+UTILISATION
+Dans Réservations, ajoutez une réservation en choisissant une salle et un
+créneau. Saisissez la date au format AAAA-MM-JJ et les heures en HH:MM.
+Pour modifier ou annuler, sélectionnez une ligne. Une annulation reste
+visible dans l’historique et libère le créneau. Deux créneaux qui se touchent
+sans se chevaucher sont acceptés.
+L’administrateur voit toutes les réservations et gère les salles. Une salle
+liée à l’historique peut être rendue indisponible.
+Le CSV et la sauvegarde binaire contiennent les réservations visibles par
+le compte connecté. « Lire une sauvegarde » affiche son contenu.
+Le serveur écrit le journal dans logs.txt à chaque demande.
+
+BASE DE DONNÉES
+La base H2 embarquée est créée automatiquement au premier démarrage.
+Le fichier ReservationDB.mv.db contient les données en cours.
+ReservationDB.sql contient l’export initial avec les comptes et les salles.
+Pour exporter les données actuelles, arrêtez le serveur, ouvrez un terminal
+dans ce dossier et exécutez :
+    java -jar ReservationSalles.jar export-base
+Cette commande remplace ReservationDB.sql.
+Pour restaurer cet export, arrêtez le serveur, déplacez l’ancienne base
+hors du dossier si elle existe, puis exécutez :
+    java -jar ReservationSalles.jar restaurer-base
+
+CODE SOURCE
+Les fichiers Java et le schéma SQL se trouvent dans src.
+Pour recompiler avec le JDK 17 ou plus récent, lancez construire.bat.
+Laissez lib/h2.jar à côté du JAR dans le sous-dossier lib.
+Le serveur écoute sur 127.0.0.1:5000. Tous les clients de démonstration
+se lancent sur la même machine. Si le serveur s’arrête, redémarrez-le et
+reconnectez-vous après le message du client.
